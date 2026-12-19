@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-websocket/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-websocket/releases/download/v0.2.0-alpha.10/plugin-websocket.zip",
-  "sha256": "8093a2d24396f05176ebd83e6a9b2e95bb05d54272521e3f45fed4c24bfcc467"
+  "sha256": "f817235334b2bbb35d5205c2121994161582d79446fd92d1470633b29ac5cf19"
 }
